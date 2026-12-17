@@ -29,7 +29,7 @@ Mac 过热时不会提醒你，它只会变慢：macOS 悄悄降低频率，风�
 
 - **一眼看懂。** 一切正常时数字保持平静，随着升高先变橙色，再变红色。
 - **告诉你原因。** 你能看到发热开始拖慢 Mac 的那一刻，也能看到 GPU 卡在低频率的情况。
-- **原生又轻巧。** 只有一个小应用。不需要 Homebrew，没有辅助进程，不用 `sudo`，没有 Electron，不联网。
+- **原生又轻巧。** 只有一个小应用，会自己保持最新。不需要 Homebrew，没有辅助进程，不用 `sudo`，没有 Electron。
 
 ## 一键查看全部
 
@@ -70,13 +70,15 @@ brew install --cask evilork/tap/thermalbar
 
 ThermalBar 默认开机登录时自动打开；可在 **设置 → 通用（Settings → General）** 中关闭。
 
+**更新。** 从 2.1 版本起，ThermalBar 会自动更新：它每天向 GitHub 询问一次是否有新版本，只有新版本带有相同的开发者签名和 Apple 公证时才会安装。可在 **设置 → 通用（Settings → General）** 中关闭。2.0 版本无法自动更新，请手动用新版本替换一次。
+
 **从 1.0 升级？** 退出旧版应用，用新版替换即可。2.0 版本会自动停用旧的 `macmon` 辅助程序。`macmon` 仍保留在系统中；如果没有其他程序在用，可以用 `brew uninstall macmon` 删除。
 
 **系统要求：** Apple Silicon Mac（M1 或更新）和 macOS 13 Ventura 或更高版本。
 
 ## 隐私
 
-ThermalBar 只读取传感器。它从不更改风扇转速、频率或系统设置，不发起任何网络请求，任何数据都不会离开你的 Mac。统计用的历史记录保存在 `~/Library/Application Support/ThermalBar`。
+ThermalBar 只读取传感器。它从不更改风扇转速、频率或系统设置，你的读数和统计数据永远不会离开你的 Mac。它唯一的网络请求是每天一次的更新检查：向 GitHub 询问最新版本，不发送任何其他内容（可在 **设置 → 通用（Settings → General）** 中关闭）。统计用的历史记录保存在 `~/Library/Application Support/ThermalBar`。
 
 ## 默认阈值
 

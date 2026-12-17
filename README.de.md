@@ -29,7 +29,7 @@ Ein Mac sagt dir nicht, wenn er überhitzt. Er wird einfach langsamer: macOS sen
 
 - **Ein Blick genügt.** Die Zahlen bleiben ruhig, solange alles in Ordnung ist, und werden orange, dann rot, wenn sie steigen.
 - **Es sagt dir, warum.** Du siehst den Moment, in dem Hitze den Mac ausbremst, und wann die GPU bei niedrigem Takt hängen bleibt.
-- **Nativ und leicht.** Eine kleine App. Kein Homebrew, kein Hilfsprozess, kein `sudo`, kein Electron, kein Netzwerk.
+- **Nativ und leicht.** Eine kleine App, die sich selbst aktuell hält. Kein Homebrew, kein Hilfsprozess, kein `sudo`, kein Electron.
 
 ## Alles mit einem Klick
 
@@ -70,13 +70,15 @@ brew install --cask evilork/tap/thermalbar
 
 ThermalBar startet standardmäßig beim Anmelden; das schaltest du unter **Einstellungen → Allgemein (Settings → General)** aus.
 
+**Updates.** Ab Version 2.1 aktualisiert sich ThermalBar selbst: Einmal am Tag fragt es bei GitHub nach, ob eine neue Version erschienen ist, und installiert sie nur, wenn sie dieselbe Entwicklersignatur und die Notarisierung von Apple trägt. Schalte das unter **Einstellungen → Allgemein (Settings → General)** aus. Version 2.0 kann sich nicht selbst aktualisieren; ersetze sie einmal von Hand durch die neue Version.
+
 **Update von 1.0?** Beende die alte App und ersetze sie durch die neue. Version 2.0 schaltet den alten `macmon`-Helfer von selbst ab. `macmon` bleibt installiert; entferne es mit `brew uninstall macmon`, wenn nichts anderes es nutzt.
 
 **Voraussetzungen:** ein Mac mit Apple Silicon (M1 oder neuer) und macOS 13 Ventura oder neuer.
 
 ## Datenschutz
 
-ThermalBar liest nur Sensoren. Es ändert niemals Lüfterdrehzahlen, Taktraten oder Systemeinstellungen, stellt keine Netzwerkanfragen, und nichts verlässt deinen Mac. Der Verlauf für die Statistik bleibt in `~/Library/Application Support/ThermalBar`.
+ThermalBar liest nur Sensoren. Es ändert niemals Lüfterdrehzahlen, Taktraten oder Systemeinstellungen, und deine Messwerte und Statistiken verlassen deinen Mac nie. Seine einzige Netzwerkanfrage ist die tägliche Update-Prüfung: Es fragt bei GitHub nach der neuesten Version und sendet sonst nichts (schalte sie unter **Einstellungen → Allgemein (Settings → General)** aus). Der Verlauf für die Statistik bleibt in `~/Library/Application Support/ThermalBar`.
 
 ## Standard-Schwellenwerte
 

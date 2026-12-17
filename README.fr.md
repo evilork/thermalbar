@@ -29,7 +29,7 @@ Un Mac ne vous prévient pas quand il surchauffe. Il ralentit, tout simplement�
 
 - **D’un coup d’œil.** Les chiffres restent calmes tant que tout va bien, puis passent à l’orange, puis au rouge à mesure qu’ils montent.
 - **Il vous explique pourquoi.** Vous voyez le moment où la chaleur commence à ralentir le Mac, et quand le GPU reste bloqué à une fréquence basse.
-- **Natif et léger.** Une seule petite app. Pas de Homebrew, pas de processus auxiliaire, pas de `sudo`, pas d’Electron, pas de réseau.
+- **Natif et léger.** Une seule petite app qui se tient à jour toute seule. Pas de Homebrew, pas de processus auxiliaire, pas de `sudo`, pas d’Electron.
 
 ## Tout en un clic
 
@@ -70,13 +70,15 @@ brew install --cask evilork/tap/thermalbar
 
 ThermalBar s’ouvre à la connexion par défaut ; désactivez cette option dans **Réglages → Général (Settings → General)**.
 
+**Mises à jour.** Depuis la version 2.1, ThermalBar se met à jour tout seul : une fois par jour, il demande à GitHub si une nouvelle version est disponible, et ne l’installe que si elle porte la même signature de développeur et la notarisation d’Apple. Désactivez cette option dans **Réglages → Général (Settings → General)**. La version 2.0 ne peut pas se mettre à jour seule : remplacez-la une fois à la main par la nouvelle.
+
 **Vous passez de la 1.0 ?** Quittez l’ancienne app et remplacez-la par la nouvelle. La version 2.0 désactive d’elle-même l’ancien assistant `macmon`. `macmon` reste installé ; supprimez-le avec `brew uninstall macmon` si rien d’autre ne l’utilise.
 
 **Configuration requise :** un Mac Apple Silicon (M1 ou plus récent) et macOS 13 Ventura ou version ultérieure.
 
 ## Confidentialité
 
-ThermalBar ne fait que lire les capteurs. Il ne modifie jamais la vitesse des ventilateurs, les fréquences ou les réglages du système, n’envoie aucune requête réseau, et rien ne quitte votre Mac. L’historique des statistiques reste dans `~/Library/Application Support/ThermalBar`.
+ThermalBar ne fait que lire les capteurs. Il ne modifie jamais la vitesse des ventilateurs, les fréquences ou les réglages du système, et vos mesures et statistiques ne quittent jamais votre Mac. Sa seule requête réseau est la vérification quotidienne des mises à jour : il demande à GitHub la dernière version et n’envoie rien d’autre (désactivez-la dans **Réglages → Général (Settings → General)**). L’historique des statistiques reste dans `~/Library/Application Support/ThermalBar`.
 
 ## Seuils par défaut
 

@@ -29,7 +29,7 @@ Un Mac no avisa cuando se sobrecalienta. Simplemente se vuelve más lento: macOS
 
 - **Un vistazo.** Las cifras se mantienen tranquilas mientras todo va bien y pasan a naranja, y luego a rojo, a medida que suben.
 - **Te explica el porqué.** Ves el momento en que el calor empieza a frenar el Mac y cuándo la GPU se queda atascada a una frecuencia baja.
-- **Nativa y ligera.** Una sola app pequeña. Sin Homebrew, sin proceso auxiliar, sin `sudo`, sin Electron, sin red.
+- **Nativa y ligera.** Una sola app pequeña que se mantiene al día sola. Sin Homebrew, sin proceso auxiliar, sin `sudo`, sin Electron.
 
 ## Todo en un clic
 
@@ -70,13 +70,15 @@ brew install --cask evilork/tap/thermalbar
 
 ThermalBar se abre al iniciar sesión de forma predeterminada; desactívalo en **Ajustes → General (Settings → General)**.
 
+**Actualizaciones.** Desde la versión 2.1, ThermalBar se actualiza solo: una vez al día pregunta a GitHub si hay una versión nueva y la instala únicamente si lleva la misma firma de desarrollador y la notarización de Apple. Desactívalo en **Ajustes → General (Settings → General)**. La versión 2.0 no puede actualizarse sola, así que sustitúyela una vez a mano por la nueva.
+
 **¿Actualizas desde la 1.0?** Cierra la app antigua y sustitúyela por la nueva. La versión 2.0 desactiva sola el antiguo ayudante `macmon`. `macmon` sigue instalado; elimínalo con `brew uninstall macmon` si nada más lo usa.
 
 **Requisitos:** un Mac con Apple Silicon (M1 o posterior) y macOS 13 Ventura o posterior.
 
 ## Privacidad
 
-ThermalBar solo lee sensores. Nunca cambia la velocidad de los ventiladores, las frecuencias ni los ajustes del sistema, no hace ninguna petición de red y nada sale de tu Mac. El historial de las estadísticas se queda en `~/Library/Application Support/ThermalBar`.
+ThermalBar solo lee sensores. Nunca cambia la velocidad de los ventiladores, las frecuencias ni los ajustes del sistema, y tus lecturas y estadísticas nunca salen de tu Mac. Su única petición de red es la comprobación diaria de actualizaciones: pide a GitHub la última versión y no envía nada más (desactívala en **Ajustes → General (Settings → General)**). El historial de las estadísticas se queda en `~/Library/Application Support/ThermalBar`.
 
 ## Umbrales predeterminados
 

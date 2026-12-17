@@ -29,7 +29,7 @@ Mac, aşırı ısındığında bunu söylemez. Sadece yavaşlar: macOS saat hız
 
 - **Tek bakış.** Her şey yolundayken rakamlar sakin kalır, yükseldikçe turuncuya, sonra kırmızıya döner.
 - **Nedenini söyler.** Isının Mac'i yavaşlatmaya başladığı anı ve GPU'nun düşük bir saat hızında takılıp kaldığı anı görürsünüz.
-- **Yerel ve hafif.** Tek, küçük bir uygulama. Homebrew yok, yardımcı süreç yok, `sudo` yok, Electron yok, ağ yok.
+- **Yerel ve hafif.** Kendini güncel tutan tek, küçük bir uygulama. Homebrew yok, yardımcı süreç yok, `sudo` yok, Electron yok.
 
 ## Her şey tek tıkta
 
@@ -70,13 +70,15 @@ brew install --cask evilork/tap/thermalbar
 
 ThermalBar varsayılan olarak oturum açıldığında başlar; bunu **Ayarlar → Genel (Settings → General)** bölümünden kapatabilirsiniz.
 
+**Güncellemeler.** ThermalBar 2.1 sürümünden itibaren kendini günceller: günde bir kez GitHub'a yeni bir sürüm çıkıp çıkmadığını sorar ve yeni sürümü yalnızca aynı geliştirici imzasını ve Apple'ın noter onayını taşıyorsa kurar. Bunu **Ayarlar → Genel (Settings → General)** bölümünden kapatabilirsiniz. 2.0 sürümü kendini güncelleyemez; onu bir kez elle yeni sürümle değiştirin.
+
 **1.0'dan mı geçiyorsunuz?** Eski uygulamadan çıkın ve yenisiyle değiştirin. 2.0 sürümü eski `macmon` yardımcısını kendiliğinden kapatır. `macmon` kurulu kalır; başka bir şey kullanmıyorsa `brew uninstall macmon` ile kaldırabilirsiniz.
 
 **Gereksinimler:** Apple Silicon'lu bir Mac (M1 veya daha yenisi) ve macOS 13 Ventura veya üzeri.
 
 ## Gizlilik
 
-ThermalBar yalnızca sensörleri okur. Fan hızlarını, saat hızlarını veya sistem ayarlarını asla değiştirmez, ağ isteği yapmaz ve Mac'inizden hiçbir şey dışarı çıkmaz. İstatistikler için tutulan geçmiş `~/Library/Application Support/ThermalBar` içinde kalır.
+ThermalBar yalnızca sensörleri okur. Fan hızlarını, saat hızlarını veya sistem ayarlarını asla değiştirmez ve okumalarınız ile istatistikleriniz Mac'inizden asla dışarı çıkmaz. Tek ağ isteği günlük güncelleme kontrolüdür: GitHub'dan en son sürümü sorar ve başka hiçbir şey göndermez (bunu **Ayarlar → Genel (Settings → General)** bölümünden kapatabilirsiniz). İstatistikler için tutulan geçmiş `~/Library/Application Support/ThermalBar` içinde kalır.
 
 ## Varsayılan eşik değerleri
 

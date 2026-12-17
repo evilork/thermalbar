@@ -29,7 +29,7 @@ A Mac does not tell you when it overheats. It just gets slower: macOS quietly lo
 
 - **One glance.** Numbers stay calm while everything is fine and turn orange, then red, as they climb.
 - **It tells you why.** You see the moment heat starts slowing the Mac down, and when the GPU gets stuck at a low clock.
-- **Native and light.** One small app. No Homebrew, no helper process, no `sudo`, no Electron, no network.
+- **Native and light.** One small app that keeps itself up to date. No Homebrew, no helper process, no `sudo`, no Electron.
 
 ## Everything in one click
 
@@ -70,13 +70,15 @@ brew install --cask evilork/tap/thermalbar
 
 ThermalBar opens at login by default; switch that off in **Settings → General**.
 
+**Updates.** From version 2.1 ThermalBar updates itself: once a day it asks GitHub whether a new version is out, and installs it only if it carries the same developer signature and Apple's notarization. Switch it off in **Settings → General**. Version 2.0 cannot update itself, so replace it with the new version once by hand.
+
 **Upgrading from 1.0?** Quit the old app and replace it with the new one. Version 2.0 turns off the old `macmon` helper by itself. `macmon` stays installed; remove it with `brew uninstall macmon` if nothing else uses it.
 
 **Requirements:** an Apple Silicon Mac (M1 or newer) and macOS 13 Ventura or later.
 
 ## Privacy
 
-ThermalBar only reads sensors. It never changes fan speeds, clocks or system settings, makes no network requests, and nothing leaves your Mac. The history for statistics stays in `~/Library/Application Support/ThermalBar`.
+ThermalBar only reads sensors. It never changes fan speeds, clocks or system settings, and your readings and statistics never leave your Mac. Its one network request is the daily update check: it asks GitHub for the latest version and sends nothing else (switch it off in **Settings → General**). The history for statistics stays in `~/Library/Application Support/ThermalBar`.
 
 ## Default thresholds
 
