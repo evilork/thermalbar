@@ -78,7 +78,7 @@ ThermalBar opens at login by default; switch that off in **Settings → General*
 
 ## Privacy
 
-ThermalBar only reads sensors. It never changes fan speeds, clocks or system settings, and your readings and statistics never leave your Mac. Its one network request is the daily update check: it asks GitHub for the latest version and sends nothing else (switch it off in **Settings → General**). The history for statistics stays in `~/Library/Application Support/ThermalBar`.
+ThermalBar only reads sensors. It never changes fan speeds, clocks or system settings, and your readings and statistics never leave your Mac. Its one network request is the daily update check: it asks GitHub for the latest version and sends nothing else (switch it off in **Settings → General**). The small ProxysVPN banner at the top of the panel is an ad for a VPN by the same developer: its logo ships inside the app, and it only opens the ProxysVPN site in your browser when you click it. The history for statistics stays in `~/Library/Application Support/ThermalBar`.
 
 ## Default thresholds
 
